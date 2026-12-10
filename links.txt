@@ -1,0 +1,12 @@
+Swagger UI (para abrir en el navegador de tu PC):
+
+ms-contenidos (9091): http://localhost:9091/swagger-ui/index.html
+ms-vinculacion (9092): http://localhost:9092/swagger-ui/index.html
+ms-donaciones (9093): http://localhost:9093/swagger-ui/index.html
+
+
+Endpoints base de las APIs:
+
+Contenidos: http://localhost:9091/api/contenidos
+Vinculación: http://localhost:9092/api/solicitudes
+Donaciones: http://localhost:9093/api/donaciones
